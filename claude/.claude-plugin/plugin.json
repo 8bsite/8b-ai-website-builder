@@ -2,7 +2,7 @@
   "name": "8b-ai-website-builder",
   "displayName": "8B AI Website Builder",
   "description": "Create animated websites and landing pages right in the Claude chat. Describe it, see it live, change it in plain words, download the HTML. No sign-up, no API key.",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "author": {
     "name": "8b Tech Ltd",
     "url": "https://8b.com"
